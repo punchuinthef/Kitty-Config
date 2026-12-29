@@ -7,7 +7,7 @@ A pre-configured setup for the Kitty Terminal Emulator.
 
 ## Material-You Support
 This has automatic theming via Matugen. Go follow their repo's installation guide. 
-My Matugen config will be [here](). You can follow those instructions there if you want my configuration. Otherwise, Matugen is the only prerequisite. 
+My Matugen config will be [here](). You can follow those instructions there if you want my configuration. Alternatively, you can use your own Matugen configuration, provided it includes a compatible Kitty template that generates a `colors.conf` at `~/.config/kitty/colors.conf`.
 
 ## Dotfile installation
 1. Clone this repository. `git clone https://github.com/punchuinthef/Kitty-Config.git`
