@@ -10,5 +10,7 @@ This has automatic theming via Matugen. Go follow their repo's installation guid
 My Matugen config will be [here](). You can follow those instructions there if you want my configuration. Otherwise, Matugen is the only prerequisite. 
 
 ## Dotfile installation
-1. Clone this repository. `git clone 
-Simply put the two dotfiles in `~/.config/kitty`. If the directory doesn't exist, create it: `mkdir -p ~/.config/kitty`
+1. Clone this repository. `git clone https://github.com/punchuinthef/Kitty-Config.git`
+2. cd into the repository: `cd Kitty-Config`
+3. Simply drag-n-drop the two dotfiles in `~/.config/kitty`. If the directory doesn't exist, create it: `mkdir -p ~/.config/kitty`
+(or, if you're a boss Linux user (that I know you are), you can simply use
